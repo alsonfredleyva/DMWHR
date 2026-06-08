@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DMW HR - Birthday Calendar</title>
+    <link rel="stylesheet" href="resources/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>🎂 DMW HR Birthday Calendar</h1>
+            <p class="subtitle">Celebrate our team members' special days!</p>
+        </header>
+
+        <!-- Search Bar -->
+        <div class="search-section">
+            <input 
+                type="text" 
+                id="searchInput" 
+                class="search-bar" 
+                placeholder="Search by name or date (MM/DD)..."
+                autocomplete="off"
+            >
+            <div class="search-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="today">Today</button>
+                <button class="filter-btn" data-filter="week">This Week</button>
+                <button class="filter-btn" data-filter="month">This Month</button>
+            </div>
+        </div>
+
+        <!-- Quick Stats -->
+        <div class="stats-section">
+            <div class="stat-card">
+                <div class="stat-number" id="todayCount">0</div>
+                <div class="stat-label">Today's Birthday</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="weekCount">0</div>
+                <div class="stat-label">This Week</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="monthCount">0</div>
+                <div class="stat-label">This Month</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="totalCount">0</div>
+                <div class="stat-label">Total Members</div>
+            </div>
+        </div>
+
+        <!-- Birthday Highlights -->
+        <div class="highlights-section">
+            <div class="highlight-card" id="todayBirthday" style="display: none;">
+                <h3>🎉 Today's Birthday</h3>
+                <div class="highlight-content" id="todayContent"></div>
+            </div>
+
+            <div class="highlight-card" id="upcomingBirthday" style="display: none;">
+                <h3>🎊 Upcoming This Week</h3>
+                <div class="highlight-content" id="upcomingContent"></div>
+            </div>
+
+            <div class="highlight-card" id="thisMonthBirthday" style="display: none;">
+                <h3>📅 This Month's Birthdays</h3>
+                <div class="highlight-content" id="monthContent"></div>
+            </div>
+        </div>
+
+        <!-- Calendar View -->
+        <div class="calendar-section">
+            <div class="calendar-header">
+                <button class="calendar-nav-btn" id="prevMonth">← Previous</button>
+                <h2 id="calendarTitle">June 2026</h2>
+                <button class="calendar-nav-btn" id="nextMonth">Next →</button>
+            </div>
+            <div class="calendar-container">
+                <div class="calendar-weekdays">
+                    <div class="weekday">Sun</div>
+                    <div class="weekday">Mon</div>
+                    <div class="weekday">Tue</div>
+                    <div class="weekday">Wed</div>
+                    <div class="weekday">Thu</div>
+                    <div class="weekday">Fri</div>
+                    <div class="weekday">Sat</div>
+                </div>
+                <div class="calendar-grid" id="calendarGrid">
+                    <!-- Calendar days will be inserted here -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <h2>All Team Members</h2>
+            <div class="profiles-grid" id="profilesGrid">
+                <!-- Profiles will be inserted here -->
+            </div>
+        </div>
+
+        <!-- No Results Message -->
+        <div class="no-results" id="noResults" style="display: none;">
+            <p>No results found. Try a different search term.</p>
+        </div>
+    </div>
+
+    <script src="resources/script.js"></script>
+</body>
+</html>
